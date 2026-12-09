@@ -283,7 +283,7 @@ h3 {
 
 
 .about-grid,
-.spaces-grid,
+.services-grid,
 .faq-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -302,13 +302,13 @@ h3 {
   border-radius: var(--radius-card);
 }
 
-.space-list {
+.service-list {
   display: flex;
   flex-direction: column;
   gap: 1rem;
 }
 
-.space-card {
+.service-card {
   display: flex;
   align-items: center;
   gap: 1rem;
@@ -317,17 +317,17 @@ h3 {
   border-radius: 16px;
 }
 
-.space-card h3 {
+.service-card h3 {
   font-size: 1rem;
   margin-bottom: 0.35rem;
 }
 
-.space-card p {
+.service-card p {
   font-size: 0.85rem;
   margin-bottom: 0;
 }
 
-.space-icon {
+.service-icon {
   width: 48px;
   height: 48px;
   flex: 0 0 48px;
@@ -451,76 +451,6 @@ h3 {
   color: var(--color-on-accent);
 }
 
-
-
-.pricing-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1rem;
-  margin-top: 2rem;
-}
-
-.price-card {
-  position: relative;
-  padding: 1.5rem;
-  background: var(--color-surface);
-  border: 1px solid transparent;
-  border-radius: var(--radius-card);
-}
-
-.price-card h3 {
-  font-size: 1rem;
-}
-
-.price {
-  color: var(--color-text);
-  font-size: 1.8rem;
-  font-weight: 700;
-  margin-bottom: 1rem;
-}
-
-.price span {
-  color: var(--color-muted);
-  font-size: 0.7rem;
-  font-weight: 400;
-}
-
-.price-card ul {
-  min-height: 125px;
-  padding-left: 1.2rem;
-  color: var(--color-muted);
-  font-size: 0.85rem;
-}
-
-.price-card li {
-  margin-bottom: 0.5rem;
-}
-
-.price-card .btn {
-  width: 100%;
-}
-
-.price-card.featured {
-  background: var(--color-accent);
-  color: var(--color-on-accent);
-}
-
-.featured .price,
-.featured ul {
-  color: var(--color-on-accent);
-}
-
-.popular-label {
-  display: inline-block;
-  padding: 0.25rem 0.7rem;
-  border-radius: var(--radius-pill);
-  background: var(--color-bg);
-  color: var(--color-accent);
-  font-size: 0.7rem;
-  font-weight: 600;
-}
-
-
 .site-footer {
   padding-block: 2rem;
   background: var(--color-footer);
@@ -567,7 +497,7 @@ input:focus-visible {
   }
 
   .about-grid,
-  .spaces-grid,
+  .services-grid,
   .faq-grid {
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
@@ -583,10 +513,6 @@ input:focus-visible {
 
   .testimonios-card {
     min-width: 48%;
-  }
-
-  .pricing-grid {
-    grid-template-columns: repeat(2, 1fr);
   }
 
   .footer-content,
@@ -612,11 +538,4 @@ input:focus-visible {
     flex: 1;
   }
 
-  .pricing-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .price-card.featured {
-    transform: translateY(-0.7rem);
-  }
 }
