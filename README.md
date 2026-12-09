@@ -8,6 +8,8 @@ Enlace repositorio: https://github.com/lauramelisarb-hash/valhalla-landing--Laur
 
 Sitio publicado: https://lauramelisarb-hash.github.io/valhalla-landing--Laura---Ramirez-/
 
+Movil y escritorio: Los pantallazos estan en la carpeta de img
+
 
 ## Decisiones técnicas
 
@@ -21,4 +23,13 @@ Utilicé Flexbox para organizar elementos que necesitaban alinearse en una misma
 
 ### 3. Menú de navegación sin JavaScript
 
-Decidí construir el menú utilizando únicamente HTML y CSS, sin necesidad de JavaScript, porque la página no requería interacciones complejas. Utilicé enlaces HTML para dirigir al usuario a las diferentes secciones de la página mediante sus identificadores (`id`). De esta manera, logré una navegación sencilla y funcional.
+Decidí construir el menú utilizando únicamente HTML y CSS. Utilicé enlaces HTML para dirigir al usuario a las diferentes secciones de la página mediante sus identificadores (`id`). De esta manera, logré una navegación sencilla y funcional.
+
+### 4. Uso de IA
+
+Utilice la IA para la creacion de class y los id, para que quedaran coherentes y utilizados en ingles. 
+Tambien la use para explicacion del carrusel de la parte de los testimonios. 
+
+### 5. Retos
+
+Tuve algunas dificultades para organizar las columnas y filas, pero al leer la documentacion logre organizarlo, tambien para realizar algunas cosas desde git, pero lo solucione. 
